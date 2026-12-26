@@ -16,9 +16,9 @@ const expectedRelease = `data-release="v${JSON.parse(fs.readFileSync(manifestNei
 const analyticsWebsiteId = 'dde37bb1-f07e-4a10-a349-719b4149923b';
 const mainWebsiteId = '1a85e912-04b3-4ad9-a1f2-15416d15311f';
 const pages = new Map([
-  ['index.html', { lang: 'en', pricingUrl: 'https://agentmesh360.com/app/#pricing' }],
+  ['index.html', { lang: 'zh-CN', pricingUrl: 'https://agentmesh360.com/app/?lang=zh-CN#pricing' }],
   ['zh/index.html', { lang: 'zh-CN', pricingUrl: 'https://agentmesh360.com/app/?lang=zh-CN#pricing' }],
-  ['en/index.html', { lang: 'en', pricingUrl: 'https://agentmesh360.com/app/#pricing' }],
+  ['en/index.html', { lang: 'en', pricingUrl: 'https://agentmesh360.com/app/?lang=en#pricing' }],
   ['ja/index.html', { lang: 'ja', pricingUrl: 'https://agentmesh360.com/app/?lang=ja#pricing' }],
   ['ko/index.html', { lang: 'ko', pricingUrl: 'https://agentmesh360.com/app/?lang=ko#pricing' }],
 ]);
